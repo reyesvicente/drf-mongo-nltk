@@ -1,0 +1,17 @@
+# .dockerignore
+*.pyc
+*.pyo
+*.pyd
+__pycache__
+*.db
+*.sqlite3
+
+# Exclude the frontend build files
+frontend/node_modules
+frontend/build
+
+# Exclude backend build files
+backend/__pycache__
+backend/*.pyc
+backend/*.pyo
+backend/*.pyd
