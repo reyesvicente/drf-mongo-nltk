@@ -6,3 +6,7 @@ class ExtractedDataSerializer(serializers.ModelSerializer):
     class Meta:
         model = ExtractedData
         fields = '__all__'
+
+
+class FileUploadSerializer(serializers.Serializer):
+    file = serializers.FileField()
