@@ -142,5 +142,5 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 CORS_ALLOWED_ORIGINS = [
-    "https://main--drf-mongo-nltk.netlify.app",
+    "https://drf-mongo-nltk.vercel.app/",
 ]
