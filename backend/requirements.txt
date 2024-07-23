@@ -7,7 +7,7 @@ dataclasses==0.6
 Django
 django-cors-headers==4.4.0
 djangorestframework==3.15.2
-djongo==1.2.31
+djongo
 dnspython==2.6.1
 joblib==1.4.2
 nltk==3.8.1
