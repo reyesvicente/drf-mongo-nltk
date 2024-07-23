@@ -23,7 +23,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = "django-insecure-m1_)2jpyr=9fzd=v+x53s9qqh9w1*s3(g0y8b8!39$wx$o!hd+"
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
 ALLOWED_HOSTS = ['drf-mongo-ntlk.onrender.com']
 
