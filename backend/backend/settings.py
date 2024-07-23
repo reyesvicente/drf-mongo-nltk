@@ -25,7 +25,7 @@ SECRET_KEY = "django-insecure-m1_)2jpyr=9fzd=v+x53s9qqh9w1*s3(g0y8b8!39$wx$o!hd+
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['drf-mongo-ntlk.onrender.com']
 
 
 # Application definition
@@ -142,5 +142,5 @@ MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
 
 CORS_ALLOWED_ORIGINS = [
-    "http://localhost:3000",
+    "https://main--drf-mongo-nltk.netlify.app",
 ]
